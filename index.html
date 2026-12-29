@@ -19,7 +19,9 @@ a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .flow li{border:2px solid var(--accent);border-radius:4px;padding:6px 12px}
 .flow.old li{border:2px dashed var(--bad)}
 .item{border-top:1px solid var(--line);padding:16px 0}
-h3{margin:0;font-size:1.1rem}
+h3{margin:16px 0 4px;font-size:1.05rem}
+summary{cursor:pointer;font-weight:600;font-size:1.1rem;color:var(--accent)}
+summary:focus-visible{outline:3px solid var(--accent)}
 </style>
 </head>
 <body>
@@ -35,21 +37,14 @@ h3{margin:0;font-size:1.1rem}
 <ol class="flow"><li>Acolhimento</li><li>Diagnóstico</li><li>Apresentação técnica</li><li>Proposta</li></ol>
 
 <h2>Projetos</h2>
-<div class="item"><h3><a data-doc href="docs/01-redesenho-jornada-cliente.md">Redesenho da jornada do cliente</a></h3><p>AS-IS, TO-BE, gargalos e treinamento.</p></div>
-<div class="item"><h3><a data-doc href="docs/02-fluxo-ia-prompts-padronizados.md">Padronização de prompts com IA</a></h3><p>Blocos reutilizáveis no Gemini e no CapCut IA para reduzir retrabalho.</p></div>
-<div class="item"><h3><a data-doc href="docs/03-estudo-caso-req-to-pay.md">Ciclo Req to Pay</a></h3><p>Estudo conceitual de riscos e controles.</p></div>
+<p>Toque em um título para abrir.</p>
+<details class="item"><summary>1. Redesenho da jornada do cliente</summary><p>Atendimento numa rede de estética a laser: o centro da conversa passou de descontos e cortesias para diagnóstico e apresentação técnica.</p><h3>Antes (AS-IS)</h3><ol><li>Cliente chega</li><li>Conversa começa por preço</li><li>Oferta de desconto ou cortesia</li><li>Sem aceite, nova concessão; com aceite, fecha sem diagnóstico estruturado</li></ol><h3>Gargalos</h3><ul><li>Valor percebido concentrado no preço</li><li>Negociação repetitiva, baseada em concessões</li><li>Necessidade do cliente pouco explorada antes da proposta</li></ul><h3>Depois (TO-BE)</h3><ol><li>Acolhimento</li><li>Diagnóstico da necessidade</li><li>Apresentação técnica</li><li>Proposta alinhada ao diagnóstico</li><li>Esclarecimento de dúvidas</li><li>Decisão do cliente e registro</li></ol><h3>O que eu fiz</h3><ul><li>Apliquei o roteiro consultivo no atendimento</li><li>Treinei a equipe no roteiro</li></ul><h3>Próximos passos propostos</h3><ul><li>Homologar ajustes em pequena escala</li><li>Gerir a mudança: ouvir objeções e acompanhar a adoção</li></ul><h3>KPIs sugeridos</h3><ul><li>Taxa de conversão</li><li>Frequência de descontos e cortesias</li><li>Adesão ao roteiro</li></ul></details>
+<details class="item"><summary>2. Padronização de prompts com IA</summary><p>Com Gemini e CapCut IA, pedidos soltos geravam inconsistência e retrabalho. A solução foi dividir cada pedido em blocos reutilizáveis.</p><h3>Fluxo</h3><ol><li>Definir o objetivo</li><li>Preencher os blocos</li><li>Gerar no Gemini</li><li>Ajustar só o bloco com falha</li><li>Montar no CapCut IA</li><li>Revisar e publicar</li></ol><h3>Blocos do prompt</h3><ul><li>[Personagem]: visual e personalidade fixos</li><li>[Ação]: o que faz, em uma frase</li><li>[Cenário]: local, iluminação e enquadramento</li><li>[Tom de Voz]: como fala</li></ul><h3>Ganho</h3><p>Blocos reaproveitados, personagem mais consistente e correção apenas do trecho com falha.</p><h3>Cuidados</h3><ul><li>Revisão humana antes de publicar</li><li>Nenhum dado ou imagem de cliente nos prompts</li><li>Nenhuma promessa de resultado estético</li></ul></details>
+<details class="item"><summary>3. Ciclo Req to Pay (estudo conceitual)</summary><p>Estudo para demonstrar entendimento do processo, não uma implantação realizada.</p><h3>Fluxo</h3><ol><li>Requisição</li><li>Pedido de compra</li><li>Ingresso fiscal: conferir nota, pedido e recebimento</li><li>Aprovação (divergências voltam com justificativa)</li><li>Pagamento</li></ol><h3>Riscos e controles</h3><ul><li><b>Pagamento em duplicidade:</b> a automação bloqueia nota repetida; o PMO define quem trata exceções.</li><li><b>Erro na nota:</b> a automação compara nota, pedido e recebimento; o PMO padroniza o tratamento.</li><li><b>Atraso:</b> a automação alerta vencimentos; o PMO acompanha SLAs e escala pendências.</li></ul><h3>KPIs sugeridos</h3><ul><li>Notas sem divergência</li><li>Pagamentos no prazo</li><li>Duplicidades bloqueadas</li></ul></details>
 
 <h2>Templates de PMO</h2>
-<p><a data-doc href="templates/controle-status-projeto.csv">Controle de status</a> e <a data-doc href="templates/checklist-homologacao.md">checklist de homologação</a>.</p>
+<details class="item"><summary>Controle de status do projeto (exemplo)</summary><ol><li>Mapear o fluxo AS-IS (analista de processos)</li><li>Desenhar o fluxo TO-BE (analista de processos)</li><li>Validar o fluxo com a área (líder da área)</li><li>Treinar a equipe (líder da área)</li><li>Executar o checklist (PMO)</li><li>Liberar e acompanhar (PMO)</li></ol></details>
+<details class="item"><summary>Checklist de homologação</summary><ul><li>Fluxo TO-BE validado pela área</li><li>Exceções mapeadas, com responsável</li><li>Cenários principal e de erro testados</li><li>Pendências críticas resolvidas</li><li>Equipe treinada e com material de apoio</li><li>Canal de suporte informado</li><li>Plano de retorno definido</li><li>Indicadores definidos</li><li>Aceite do cliente registrado</li></ul></details>
 </main>
-<script>
-// No GitHub Pages, abre os arquivos no GitHub, que renderiza Markdown e Mermaid
-if (location.hostname.endsWith('.github.io')) {
-  const user = location.hostname.split('.')[0];
-  document.querySelectorAll('[data-doc]').forEach(a => {
-    a.href = `https://github.com/${user}/portfolio-processos-projetos/blob/main/${a.getAttribute('href')}`;
-  });
-}
-</script>
 </body>
 </html>
