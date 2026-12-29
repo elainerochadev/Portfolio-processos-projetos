@@ -1,0 +1,7 @@
+﻿ID;Etapa;Atividade;Responsável;Prazo;Status;Dependência;Observações
+1;Diagnóstico;Mapear o fluxo AS-IS;Analista de processos;Semana 1;A fazer;;Exemplo de preenchimento
+2;Desenho;Desenhar o fluxo TO-BE;Analista de processos;Semana 2;A fazer;1;
+3;Desenho;Validar o fluxo com a área;Líder da área;Semana 2;A fazer;2;
+4;Treinamento;Treinar a equipe;Líder da área;Semana 3;A fazer;3;
+5;Homologação;Executar o checklist;PMO;Semana 4;A fazer;4;
+6;Implantação;Liberar e acompanhar;PMO;Semana 5;A fazer;5;

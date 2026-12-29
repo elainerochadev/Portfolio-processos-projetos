@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elaine Bahiense · Processos e Projetos</title>
+<style>
+:root{color-scheme:light;--bg:#f5f8f8;--fg:#122a33;--muted:#4d646c;--line:#c5d5d8;--accent:#00695c;--bad:#a6372b}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1e24;--fg:#e8f0f1;--muted:#a9bec3;--line:#2d464e;--accent:#5fd0bc;--bad:#ff9d8f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:48px 20px}
+h1{font:600 clamp(2rem,7vw,3rem)/1.1 Georgia,serif;margin:0 0 12px}
+h2{font:600 1.4rem Georgia,serif;margin:48px 0 8px}
+p{margin:0 0 12px;color:var(--muted)}
+a{color:var(--accent);font-weight:600}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.flow{list-style:none;padding:0;margin:8px 0 20px;display:flex;flex-wrap:wrap;gap:8px}
+.flow li{border:2px solid var(--accent);border-radius:4px;padding:6px 12px}
+.flow.old li{border:2px dashed var(--bad)}
+.item{border-top:1px solid var(--line);padding:16px 0}
+h3{margin:0;font-size:1.1rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Elaine Bahiense</h1>
+<p>Portfólio para a vaga de Estágio em Processos e Projetos (PMO / Implantação) na V360.</p>
+
+<h2>Um processo que redesenhei</h2>
+<p>Atendimento numa rede de estética a laser. Apliquei o roteiro consultivo e treinei a equipe.</p>
+<strong>Antes</strong>
+<ol class="flow old"><li>Preço</li><li>Desconto ou cortesia</li><li>Nova concessão</li></ol>
+<strong>Depois</strong>
+<ol class="flow"><li>Acolhimento</li><li>Diagnóstico</li><li>Apresentação técnica</li><li>Proposta</li></ol>
+
+<h2>Projetos</h2>
+<div class="item"><h3><a data-doc href="docs/01-redesenho-jornada-cliente.md">Redesenho da jornada do cliente</a></h3><p>AS-IS, TO-BE, gargalos e treinamento.</p></div>
+<div class="item"><h3><a data-doc href="docs/02-fluxo-ia-prompts-padronizados.md">Padronização de prompts com IA</a></h3><p>Blocos reutilizáveis no Gemini e no CapCut IA para reduzir retrabalho.</p></div>
+<div class="item"><h3><a data-doc href="docs/03-estudo-caso-req-to-pay.md">Ciclo Req to Pay</a></h3><p>Estudo conceitual de riscos e controles.</p></div>
+
+<h2>Templates de PMO</h2>
+<p><a data-doc href="templates/controle-status-projeto.csv">Controle de status</a> e <a data-doc href="templates/checklist-homologacao.md">checklist de homologação</a>.</p>
+</main>
+<script>
+// No GitHub Pages, abre os arquivos no GitHub, que renderiza Markdown e Mermaid
+if (location.hostname.endsWith('.github.io')) {
+  const user = location.hostname.split('.')[0];
+  document.querySelectorAll('[data-doc]').forEach(a => {
+    a.href = `https://github.com/${user}/portfolio-processos-projetos/blob/main/${a.getAttribute('href')}`;
+  });
+}
+</script>
+</body>
+</html>
