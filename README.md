@@ -1,6 +1,6 @@
 # Elaine Bahiense · Processos e Projetos
 
-Portfólio Processos e Projetos (PMO / Implantação)**
+Portfólio Processos e Projetos (PMO / Implantação
 
 Trago experiência prática em atendimento consultivo numa rede de estética a laser e uso de Inteligência Artificial no dia a dia. Aqui mostro como analiso um fluxo, identifico gargalos e documento um padrão.
 
