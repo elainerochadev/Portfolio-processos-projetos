@@ -1,6 +1,6 @@
 # Elaine Bahiense · Processos e Projetos
 
-Portfólio para a vaga de **Estágio em Processos e Projetos (PMO / Implantação)** na V360.
+Portfólio Processos e Projetos (PMO / Implantação)**
 
 Trago experiência prática em atendimento consultivo numa rede de estética a laser e uso de Inteligência Artificial no dia a dia. Aqui mostro como analiso um fluxo, identifico gargalos e documento um padrão.
 
