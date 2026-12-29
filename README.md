@@ -1,22 +1,15 @@
-# Elaine Bahiense · Processos e Projetos
 
-Portfólio Processos e Projetos (PMO / Implantação
+Elaine Bahiense · Processos e Projetos
 
-Trago experiência prática em atendimento consultivo numa rede de estética a laser e uso de Inteligência Artificial no dia a dia. Aqui mostro como analiso um fluxo, identifico gargalos e documento um padrão.
+Portfólio profissional em Processos e Projetos (PMO / Implantação).
 
-## Projetos
+Abrir o portfólio
 
-| # | Projeto | O que demonstra | Natureza |
-|---|---------|-----------------|----------|
-| 1 | [Redesenho da jornada do cliente](docs/01-redesenho-jornada-cliente.md) | AS-IS, TO-BE, gargalos, gestão da mudança | Caso prático |
-| 2 | [Padronização de prompts com IA](docs/02-fluxo-ia-prompts-padronizados.md) | Padrão reutilizável, redução de retrabalho | Caso prático |
-| 3 | [Ciclo Req to Pay](docs/03-estudo-caso-req-to-pay.md) | Fluxo, riscos, controles e papel do PMO | Estudo conceitual |
+Projeto 	O que demonstra 	Natureza
+Redesenho da jornada do cliente 	AS-IS, TO-BE, gargalos e treinamento 	Caso prático
+Padronização de prompts com IA 	Padrão reutilizável e menos retrabalho 	Caso prático
+Ciclo Req to Pay 	Riscos, controles e papel do PMO 	Estudo conceitual
 
-## Competências em foco
+Inclui templates de controle de status e checklist de homologação.
 
-- Mapeamento de processos (AS-IS e TO-BE)
-- Documentação padronizada
-- Identificação de riscos e proposta de controles
-- Uso de IA com prompts estruturados
-
-> Os casos práticos são descritos sem dados de clientes ou informações internas da empresa.
+Os casos práticos são descritos sem dados de clientes ou informações internas da empresa.
